@@ -56,7 +56,7 @@ export default function Header() {
           </ul>
         </nav>
         <div className="flex gap-[5px]">
-          <button className="flex p-2 cursor-pointer">
+          <button className="flex p-2 cursor-pointer transition-all duration-200 hover:scale-125">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="2em"
@@ -75,7 +75,7 @@ export default function Header() {
             </svg>
           </button>
           <Link href="/profile">
-            <button className="flex p-2 cursor-pointer">
+            <button className="flex p-2 cursor-pointer transition-all duration-200 hover:scale-125">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="2em"
@@ -90,7 +90,7 @@ export default function Header() {
             </button>
           </Link>
           <Link href="/cart">
-          <button className="flex p-2 cursor-pointer">
+          <button className="flex p-2 cursor-pointer transition-all duration-200 hover:scale-125">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="2em"

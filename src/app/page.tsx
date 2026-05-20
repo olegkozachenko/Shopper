@@ -5,19 +5,18 @@ import Link from "next/link";
 import CategoryCard from "@/components/CategoryCard";
 export default function Home() {
   return (
-    <main className="px-100">
+    <main className="" style={{ padding: '0 100px' }}>
       <Header></Header>
       <div className="">
         <div className={styles.infoBlock}></div>
-        
-         <div className="" > 
-          <h1 className="text-[50px] font-semibold ">
+         <div className="" style={{ padding: '50px 0px' }} > 
+          <h1 className="text-[50px] font-semibold " style={{ paddingBottom: '25px' }}>
             Подобрали для вас
           </h1>
-          <div className="flex flex-row gap-[10px] flex justify-between ">
+          <div className="flex flex-row gap-[10px] flex justify-between">
             <ItemCard
               id={1}
-              name={"Samba"}
+              name={"Samba og black"}
               price={6999}
               imageUrl={"/itemsPic/Samba_OG_Shoes_Black_B75807_04_standard.jpg"}
               linkText="За покупками"
@@ -25,47 +24,50 @@ export default function Home() {
             />
             <ItemCard
               id={1}
-              name={"Samba"}
+              name={"Samba og white"}
               price={6999}
-              imageUrl={"/itemsPic/Samba_OG_Shoes_Black_B75807_04_standard.jpg"}
+              imageUrl={"/itemsPic/Samba_OG_Shoes_White_B75806_04_standard.jpg"}
               linkText="За покупками"
               description="Описание"
             />
             <ItemCard
               id={1}
-              name={"Samba"}
+              name={"Handball spezial yellow"}
               price={6999}
-              imageUrl={"/itemsPic/Samba_OG_Shoes_Black_B75807_04_standard.jpg"}
+              imageUrl={"/itemsPic/HANDBALL_SPEZIAL_SHOES_Yellow_IH1494_04_standard.jpg"}
               linkText="За покупками"
               description="Описание"
             />
             <ItemCard
               id={1}
-              name={"Samba"}
+              name={"Handball spezial blue"}
               price={6999}
-              imageUrl={"/itemsPic/Samba_OG_Shoes_Black_B75807_04_standard.jpg"}
+              imageUrl={"/itemsPic/Handball_Spezial_Shoes_Blue_BD7632_04_standard.jpg"}
               linkText="За покупками"
               description="Описание"
             />
           </div>
         </div>
-        <div className="">
-          <Link href="as">
+        <div className="py-100">
+          <Link href="/category">
           <h1 className="text-[50px] font-semibold">Категории</h1>
           </Link>
           <div className="flex flex-row justify-between flex-wrap gap-[30px]">
-            <CategoryCard/>
-            <CategoryCard/>
-            <CategoryCard/>
-            <CategoryCard/>
-            <CategoryCard/>
-            <CategoryCard/>
-            <CategoryCard/>
-            <CategoryCard/>
-            <CategoryCard/>
-            <CategoryCard/>
+            <CategoryCard name="some name"/> 
+            <CategoryCard name="some name"/>
+            <CategoryCard name="some name"/>
+            <CategoryCard name="some name"/>
+            <CategoryCard name="some name"/>
+            <CategoryCard name="some name"/>
+            <CategoryCard name="some name"/>
+            <CategoryCard name="some name"/>
+            <CategoryCard name="some name"/>
+            <CategoryCard name="some name"/>
           </div>
         </div>
+
+
+
       </div>
      
     </main>

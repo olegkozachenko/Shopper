@@ -1,6 +1,6 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Montserret:ital,wght@0,100..900;1,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Noto+Sans+Tamil:wght@100..900&display=swap');
-@import "tailwindcss"; 
+@import "tailwindcss";
 
 
 * {
@@ -11,7 +11,4 @@
 
 .pl-100 {
   padding-left: 100px;
-}
-.px-100{
-  padding: 0px 100px;
 }

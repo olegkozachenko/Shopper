@@ -23,22 +23,41 @@ export default function ItemCard({
   linkText,
 }: Props) {
   return (
-    <div className=" flex flex-col p-6  h-[650px] max-w-[400px] min-w-[320px] transition-all 
-      duration-200
+    <div
+      className=" flex flex-col p-6  h-[650px] max-w-[400px] min-w-[320px] transition-all 
+      duration-300
       hover:ring-1
       hover:ring-black 
       hover:ring-offset-5
-      ${className}">
+      
+      "
+    >
       <div className="">
         <Link href={`/shoes/${id}`}>
           <img className="w-[400px] h-[500px] " src={imageUrl} alt={name} />
         </Link>
       </div>
 
-      <div className="flex flex-col gap-[30px] text-black p-6" style={{ paddingLeft: '10px' }}>
-        <h1 className="text-lg font-semibold mb-1 mt-3 text-start">{name}</h1>
+      <div
+        className="flex flex-col gap-[30px] text-black p-6"
+        style={{ paddingLeft: "10px" }}
+      >
+        <div className="flex justify-between">
+          <h1 className="text-lg font-semibold mb-1 mt-3 text-start">
+            {name} 
+          </h1>
+          <h1 className="text-lg font-semibold mb-1 mt-3 text-start text-red-600" style={{ paddingRight: "10px" }}>
+             {price}
+          </h1>
+        </div>
+
         <p>{description}</p>
-        <Link href={"/"} className="text-lg font-semibold mb-1 mt-3" >{linkText}</Link>
+        <Link
+          href={"/list"}
+          className="text-lg font-semibold mb-1 mt-3 underline underline-offset-[7px] decoration-2"
+        >
+          {linkText}
+        </Link>
       </div>
     </div>
   );
