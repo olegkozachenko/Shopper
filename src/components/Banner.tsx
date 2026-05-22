@@ -11,6 +11,7 @@ interface Props {
   largeIconUrl?: string;
   largeText?: string;
   largeSpan?: string;
+  isReverse?: boolean,
 }
 
 export default function Banner({
@@ -23,11 +24,12 @@ export default function Banner({
   largeIconUrl,
   largeText,
   largeSpan,
+  isReverse=false,
 }: Props) {
   return (
     <div className="flex ">
-      <div className="flex flex-row gap-[30px]">
-        {/* Два в столбец микро чела */}
+      <div className={`flex ${isReverse ? 'flex-row-reverse' : 'flex-row'} gap-[30px]`}>
+        {/* Два микрочела в столбец*/}
         <div className="flex flex-col">
           <Link href="/" className="block ">
             <div
@@ -48,8 +50,8 @@ export default function Banner({
                   {smallSpanTextF}
                 </span>
 
-                <span className="absolute top-10 left-0 group-hover:top-0 transition-all duration-300 text-lg">
-                  ——————————
+                <span className="absolute top-10 left-0 group-hover:top-0 transition-all duration-300 text-lg  inline-flex items-center gap-1">
+                  —————————— <span className="text-[14px] font-medium text-gray-400 ">Купить</span>
                 </span>
               </div>
             </div>
@@ -68,14 +70,13 @@ export default function Banner({
               <p className="text-[21px] font-medium block group-hover:text-gray-400 transition-all duration-300">
                 {smallTextS}
               </p>
-
               <div className="relative w-full overflow-hidden">
                 <span className="text-[21px] font-medium text-gray-500 block group-hover:-translate-y-10 transition-all duration-300">
                   {smallSpanTextS}
                 </span>
 
-                <span className="absolute top-10 left-0 group-hover:top-0 transition-all duration-300 text-lg">
-                  ——————————
+                <span className="absolute top-10 left-0 group-hover:top-0 transition-all duration-300 text-lg  inline-flex items-center gap-1">
+                  —————————— <span className="text-[14px] font-medium text-gray-400 ">Купить</span>
                 </span>
               </div>
             </div>
@@ -101,9 +102,9 @@ export default function Banner({
                   {largeSpan}
                 </span>
 
-                <span className="absolute top-10 left-0 group-hover:top-0 transition-all duration-300 text-lg">
-                  ——————————
-                </span>
+               <span className="absolute top-10 left-0 group-hover:top-0 transition-all duration-300 text-lg  inline-flex items-center gap-1">
+                  —————————— <span className="text-[14px] font-medium text-gray-400 ">Купить</span>
+              </span>
               </div>
             </div>
           </Link>

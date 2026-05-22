@@ -6,15 +6,16 @@ import CategoryCard from "@/components/CategoryCard";
 import Banner from "@/components/Banner";
 import "../app/globals.css";
 export default function Home() {
+// public/otherPics/sambaBG.jpg
   return (
-    <main className="" style={{ padding: "0 100px" }}>
+    <main className="" style={{ padding: "0 100px"}}>
       <Header></Header>
       <div className="">
         <div className={styles.infoBlock}></div>
-        <div className="" style={{ padding: "50px 0px" }}>
+        <div className="" style={{ padding: "50px 0px"}}>
           <h1
             className="text-[50px] font-semibold "
-            style={{ paddingBottom: "25px" }}
+            style={{ paddingBottom: "25px"}}
           >
             Подобрали для вас
           </h1>
@@ -62,19 +63,18 @@ export default function Home() {
             <h1 className="text-[50px] font-semibold">Категории</h1>
           </Link>
           <div className="flex flex-row justify-between flex-wrap gap-[30px]">
-            <CategoryCard name="some name" />
-            <CategoryCard name="some name" />
-            <CategoryCard name="some name" />
-            <CategoryCard name="some name" />
-            <CategoryCard name="some name" />
-            <CategoryCard name="some name" />
-            <CategoryCard name="some name" />
-            <CategoryCard name="some name" />
-            <CategoryCard name="some name" />
-            <CategoryCard name="some name" />
+            <CategoryCard name="Мужчинам" iconUrl="/otherPics/logoAdidasOriginal.jpg" />
+            <CategoryCard name="Кроссовки" iconUrl="/otherPics/logoAdidasOriginal.jpg"  />
+            <CategoryCard name="Кеды" iconUrl="/otherPics/logoAdidasOriginal.jpg"  />
+            <CategoryCard name="Шлепки" iconUrl="/otherPics/logoAdidasOriginal.jpg" />
+            <CategoryCard name="Подкрадули" iconUrl="/otherPics/logoAdidasOriginal.jpg" />
+            <CategoryCard name="Женщинам" iconUrl="/otherPics/logoAdidasOriginal.jpg" />
+            <CategoryCard name="Кроссовки" iconUrl="/otherPics/logoAdidasOriginal.jpg" />
+            <CategoryCard name="Кеды" iconUrl="/otherPics/logoAdidasOriginal.jpg" />
+            <CategoryCard name="Туфлятина" iconUrl="/otherPics/logoAdidasOriginal.jpg" />
+            <CategoryCard name="Хуйня какая-то" iconUrl="/otherPics/logoAdidasOriginal.jpg" />
           </div>
         </div>
-        
         <div className="flex justify-center" style={{ padding: "100px 0px" }}>
           <Banner
             smallIconUrlF="/otherPics/logoAdidasOriginal.jpg"
@@ -88,6 +88,7 @@ export default function Home() {
             largeSpan="Большой спан пиздец"
           />
         </div>
+        
       </div>
     </main>
   );
