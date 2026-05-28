@@ -4,7 +4,6 @@ import "../app/globals.css";
 import Link from "next/link";
 
 export default function Header() {
-  const [isOpen, setIsOpen] = useState(false);
   return (
     <header className="bg-[#ffffff] sticky top-[0]">
       <div className="flex flex-row justify-between items-center">
@@ -19,7 +18,7 @@ export default function Header() {
             <li>
               <Link
                 href="/Mens"
-                className="text-black no-underline flex items-center"                
+                className="text-black no-underline flex items-center"
               >
                 Мужчинам
               </Link>
@@ -58,14 +57,15 @@ export default function Header() {
             </li>
           </ul>
         </nav>
+
         <div className="flex gap-[30px]">
-          <Link
-            href="/profile"
+          <div
             className="relative group inline-block"
-            onMouseEnter={() => setIsOpen(true)}
-            onMouseLeave={() => setIsOpen(false)}
           >
-            <button className="flex p-2 cursor-pointer transition-all duration-200 hover:scale-125">
+            <Link
+              href="/profile"
+              className="flex p-2 cursor-pointer transition-all duration-200 hover:scale-125"
+            >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="2em"
@@ -77,9 +77,9 @@ export default function Header() {
               >
                 <path d="M12 2.5a5.5 5.5 0 0 1 3.096 10.047 9.005 9.005 0 0 1 5.9 8.181.75.75 0 1 1-1.499.044 7.5 7.5 0 0 0-14.993 0 .75.75 0 0 1-1.5-.045 9.005 9.005 0 0 1 5.9-8.18A5.5 5.5 0 0 1 12 2.5ZM8 8a4 4 0 1 0 8 0 4 4 0 0 0-8 0Z"></path>
               </svg>
-            </button>
-            {isOpen && (
-              <div className="absolute left-1/2 -translate-x-1/2 top-[35px] pt-[10px] min-w-[380px] bg-white shadow-xl/30 border border-gray-100 rounded-xs">
+            </Link>
+            
+              <div className="absolute left-1/2 -translate-x-1/2 top-[35px] pt-[10px] min-w-[380px] bg-white shadow-xl/30 border border-gray-100 rounded-xs opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
                 <div
                   className="p-4 border-b border-gray-100"
                   style={{ padding: "10px 10px" }}
@@ -107,39 +107,27 @@ export default function Header() {
                     </Link>
                   </li>
                   <li className="">
-                    <Link href="/" className="text-[18px]">
-                      
-                    </Link>
+                    <Link href="/" className="text-[18px]"></Link>
                   </li>
                   <li className="">
-                    <Link href="/" className="text-[18px]">
-                      
-                    </Link>
+                    <Link href="/" className="text-[18px]"></Link>
                   </li>
                   <li className="">
-                    <Link href="/" className="text-[18px]">
-                      
-                    </Link>
+                    <Link href="/" className="text-[18px]"></Link>
                   </li>
                   <li className="">
-                    <Link href="/" className="text-[18px]">
-                      
-                    </Link>
+                    <Link href="/" className="text-[18px]"></Link>
                   </li>
                   <li className="">
-                    <Link href="/" className="text-[18px]">
-                      
-                    </Link>
+                    <Link href="/" className="text-[18px]"></Link>
                   </li>
                   <li className="">
-                    <Link href="/" className="text-[18px]">
-                      
-                    </Link>
+                    <Link href="/" className="text-[18px]"></Link>
                   </li>
                 </ul>
               </div>
-            )}
-          </Link>
+            
+          </div>
           <button className="flex p-2 cursor-pointer transition-all duration-200 hover:scale-125">
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -158,24 +146,25 @@ export default function Header() {
               ></path>
             </svg>
           </button>
-          <Link href="/cart">
-            <button className="flex p-2 cursor-pointer transition-all duration-200 hover:scale-125">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="2em"
-                height="2em"
-                strokeLinejoin="round"
-                strokeLinecap="round"
-                viewBox="0 0 24 24"
-                strokeWidth="1.5"
-                fill="none"
-                stroke="currentColor"
-              >
-                <circle r="1" cy="21" cx="9"></circle>
-                <circle r="1" cy="21" cx="20"></circle>
-                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
-              </svg>
-            </button>
+          <Link
+            href="/cart"
+            className="flex p-2 cursor-pointer transition-all duration-200 hover:scale-125"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="2em"
+              height="2em"
+              strokeLinejoin="round"
+              strokeLinecap="round"
+              viewBox="0 0 24 24"
+              strokeWidth="1.5"
+              fill="none"
+              stroke="currentColor"
+            >
+              <circle r="1" cy="21" cx="9"></circle>
+              <circle r="1" cy="21" cx="20"></circle>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
           </Link>
         </div>
       </div>

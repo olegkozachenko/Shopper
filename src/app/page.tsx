@@ -5,12 +5,13 @@ import Link from "next/link";
 import CategoryCard from "@/components/CategoryCard";
 import Banner from "@/components/Banner";
 import "../app/globals.css";
+import Footer from "@/widgets/footer";
 export default function Home() {
-// public/otherPics/sambaBG.jpg
   return (
-    <main className="" style={{ padding: "0 100px"}}>
-      <Header></Header>
-      <div className="">
+    <main className="" >
+      
+      <div className="" style={{ padding: "0 100px"}}>
+        <Header/>
         <div className={styles.infoBlock}></div>
         <div className="" style={{ padding: "50px 0px"}}>
           <h1
@@ -23,7 +24,7 @@ export default function Home() {
             <ItemCard
               id={1}
               name={"Samba og black"}
-              price={6999}
+              price={9999}
               imageUrl={"/itemsPic/Samba_OG_Shoes_Black_B75807_04_standard.jpg"}
               linkText="За покупками"
               description="Описание"
@@ -31,7 +32,7 @@ export default function Home() {
             <ItemCard
               id={1}
               name={"Samba og white"}
-              price={6999}
+              price={8999}
               imageUrl={"/itemsPic/Samba_OG_Shoes_White_B75806_04_standard.jpg"}
               linkText="За покупками"
               description="Описание"
@@ -39,7 +40,7 @@ export default function Home() {
             <ItemCard
               id={1}
               name={"Handball spezial yellow"}
-              price={6999}
+              price={10999}
               imageUrl={
                 "/itemsPic/HANDBALL_SPEZIAL_SHOES_Yellow_IH1494_04_standard.jpg"
               }
@@ -49,7 +50,7 @@ export default function Home() {
             <ItemCard
               id={1}
               name={"Handball spezial blue"}
-              price={6999}
+              price={16999}
               imageUrl={
                 "/itemsPic/Handball_Spezial_Shoes_Blue_BD7632_04_standard.jpg"
               }
@@ -90,6 +91,8 @@ export default function Home() {
         </div>
         
       </div>
+      <Footer/>
     </main>
+    
   );
 }
