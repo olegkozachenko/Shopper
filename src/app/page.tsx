@@ -73,7 +73,7 @@ export default function Home() {
             <CategoryCard name="Кроссовки" iconUrl="/otherPics/logoAdidasOriginal.jpg" />
             <CategoryCard name="Кеды" iconUrl="/otherPics/logoAdidasOriginal.jpg" />
             <CategoryCard name="Туфлятина" iconUrl="/otherPics/logoAdidasOriginal.jpg" />
-            <CategoryCard name="Хуйня какая-то" iconUrl="/otherPics/logoAdidasOriginal.jpg" />
+            <CategoryCard name="рофлокатегория" iconUrl="/otherPics/logoAdidasOriginal.jpg" />
           </div>
         </div>
         <div className="flex justify-center" style={{ padding: "100px 0px" }}>
@@ -85,8 +85,8 @@ export default function Home() {
             smallTextS="Какой-то текст 2"
             smallSpanTextS="Какой-то спан 2"
             largeIconUrl="/otherPics/logoAdidasOriginal.jpg"
-            largeText="Большой текст пиздец"
-            largeSpan="Большой спан пиздец"
+            largeText="Большой текст "
+            largeSpan="Большой спан "
           />
         </div>
         

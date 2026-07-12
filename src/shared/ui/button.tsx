@@ -9,7 +9,7 @@ export default function Button({
 text, onClick
 }: Props){
     return(
-        <button className="rounded-md bg-black text-white cursor-pointer hover:opacity-85" 
+        <button className="rounded-md bg-black text-white cursor-pointer hover:opacity-95" 
         style={{padding: '5px 25px'}} onClick={onClick}>
             {text}
         </button>
