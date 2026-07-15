@@ -3,6 +3,7 @@ import { useState } from "react";
 import Header from "@/widgets/header";
 import CardForCart from "@/components/cardForCart";
 import Button from "@/shared/ui/button";
+import Footer from "@/widgets/footer";
 export default function Cart() {
   const products = [
     {
@@ -50,12 +51,14 @@ export default function Cart() {
     }
   }
   return (
-    <main className="" style={{ padding: "0px 100px" }}>
-      <Header />
+    <main className="" >
+      <div className="" style={{ padding: "0px 100px" }}>
+        <Header></Header>
       <div
         className="flex flex-row gap-[50px]"
-        style={{padding: "25px 50px" }}
+        style={{ padding: "25px 50px" }}
       >
+        
         <div className="flex flex-col flex-1 min-w-0">
           {/* корзина + число товаров */}
           <div className="">
@@ -75,6 +78,8 @@ export default function Cart() {
             <div className="flex flex-row gap-[30px]">
             <Button
               text="Удалить товары"
+              color="black"
+              padSmall={true}
               onClick={() =>
                 setSelectedProducts([])
               }
@@ -94,23 +99,45 @@ export default function Cart() {
               ))}
             </div>
           </div>
+          
         </div>
         {/* блок итоговой цены*/}
-        <div className="sticky ring-1 w-[400px] h-[500px] flex flex-col rounded-xs shrink-0" style={{ padding: "25px 25px" }}>
+        <div className="sticky ring-1 w-[400px] flex flex-col self-start rounded-xs shrink-0" style={{ padding: "25px 25px" }}>
           <div className="flex flex-col gap-[20px]">
             <h1 className="text-[21px]">Сумма заказа</h1>
-            <div className="flex flex-row justify-between">
-              <p className="text-[21px]">{selectedProducts.length} товаров</p>
-              <p className="text-[21px]">
-                {selectedProducts.reduce((total, id) => {
-                  const product = products.find((p) => p.id === id);
-                  return total + (product ? product.price : 0);
-                }, 0)} ₽
-              </p>
+            <div className="flex flex-col gap-[10px]">
+              <div className="flex flex-row justify-between">
+                <p className="text-[21px]">{selectedProducts.length} товаров </p>
+                <p className="text-[21px]">
+                  {selectedProducts.reduce((total, id) => {
+                    const product = products.find((p) => p.id === id);
+                    return total + (product ? product.price : 0);
+                  }, 0)} ₽
+                </p>
+                
+              </div>
+              <div className="flex flex-row justify-between">
+                  <p className="text-[21px] ">
+                  К оплате:
+                  
+                </p>
+                <p className="text-[21px] ">
+                  {selectedProducts.reduce((total, id) => {
+                    const product = products.find((p) => p.id === id);
+                    return total + (product ? product.price : 0);
+                  }, 0)} ₽
+                </p>
+              </div>
+              
+              
+              <Button text="Оформить заказ" color="black" padMedium={true}/>
             </div>
           </div>
         </div>
       </div>
+      </div>
+      <Footer/>
     </main>
+    
   );
 }

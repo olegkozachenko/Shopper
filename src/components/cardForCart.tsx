@@ -35,7 +35,7 @@ export default function CardForCart({
         <img src={imageUrl} alt="item" className="w-[250px] h-[250px]" />
         <div className="flex flex-col w-full">
           <div className="flex justify-between">
-            <h1 className="text-[21px]">{text} x</h1>
+            <h1 className="text-[21px]">{text}</h1>
             <p className="text-[21px]"> {price} ₽</p>
           </div>
           <p className="text-[18px] ">42,5 RUS (9,5 UK) · {colorItem}</p>
