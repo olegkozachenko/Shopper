@@ -53,7 +53,7 @@ export default function ItemCard({
 
         <p>{description}</p>
         <Link
-          href={"/list"}
+          href="/catalog"
           className="text-lg font-semibold mb-1 mt-3 underline underline-offset-[7px] decoration-2"
         >
           {linkText}

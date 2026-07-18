@@ -30,7 +30,7 @@ export default function Home() {
               description="Описание"
             />
             <ItemCard
-              id={1}
+              id={2}
               name={"Samba og white"}
               price={8999}
               imageUrl={"/itemsPic/Samba_OG_Shoes_White_B75806_04_standard.jpg"}
@@ -38,7 +38,7 @@ export default function Home() {
               description="Описание"
             />
             <ItemCard
-              id={1}
+              id={3}
               name={"Handball spezial yellow"}
               price={10999}
               imageUrl={
@@ -48,7 +48,7 @@ export default function Home() {
               description="Описание"
             />
             <ItemCard
-              id={1}
+              id={4}
               name={"Handball spezial blue"}
               price={16999}
               imageUrl={
@@ -64,7 +64,7 @@ export default function Home() {
             <h1 className="text-[50px] font-semibold">Категории</h1>
           </Link>
           <div className="flex flex-row justify-between flex-wrap gap-[30px]">
-            <CategoryCard name="Мужчинам" iconUrl="/otherPics/logoAdidasOriginal.jpg" />
+            <CategoryCard name="Мужчинам" iconUrl="/otherPics/logoAdidasOriginal.jpg"  />
             <CategoryCard name="Кроссовки" iconUrl="/otherPics/logoAdidasOriginal.jpg"  />
             <CategoryCard name="Кеды" iconUrl="/otherPics/logoAdidasOriginal.jpg"  />
             <CategoryCard name="Шлепки" iconUrl="/otherPics/logoAdidasOriginal.jpg" />

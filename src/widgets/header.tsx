@@ -106,24 +106,6 @@ export default function Header() {
                       Мои заказы
                     </Link>
                   </li>
-                  <li className="">
-                    <Link href="/" className="text-[18px]"></Link>
-                  </li>
-                  <li className="">
-                    <Link href="/" className="text-[18px]"></Link>
-                  </li>
-                  <li className="">
-                    <Link href="/" className="text-[18px]"></Link>
-                  </li>
-                  <li className="">
-                    <Link href="/" className="text-[18px]"></Link>
-                  </li>
-                  <li className="">
-                    <Link href="/" className="text-[18px]"></Link>
-                  </li>
-                  <li className="">
-                    <Link href="/" className="text-[18px]"></Link>
-                  </li>
                 </ul>
               </div>
             

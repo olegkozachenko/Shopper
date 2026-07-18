@@ -5,10 +5,11 @@ import Link from "next/link"
 interface Props{
     name: string;
     iconUrl: string;
+    linkText?: string;
 }
 
 export default function CategoryCard({
-    name, iconUrl,
+    name, iconUrl, linkText
 }: Props){
     return(
         <div className="flex flex-row  items-center justify-between  max-w-[300px] min-w-[300px]  min-h-[150px] cursor-pointer
