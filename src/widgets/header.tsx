@@ -5,7 +5,7 @@ import Link from "next/link";
 
 export default function Header() {
   return (
-    <header className="bg-[#ffffff] sticky top-[0]">
+    <header className="bg-[#ffffff] sticky top-[0] absolute z-50">
       <div className="flex flex-row justify-between items-center">
         <Link
           href="/"
@@ -79,7 +79,7 @@ export default function Header() {
               </svg>
             </Link>
             
-              <div className="absolute left-1/2 -translate-x-1/2 top-[35px] pt-[10px] min-w-[380px] bg-white shadow-xl/30 border border-gray-100 rounded-xs opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+              <div className="absolute left-1/2 -translate-x-1/2 top-[35px] pt-[10px] min-w-[380px] bg-white shadow-xl/30 border border-gray-100 rounded-xs opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 ">
                 <div
                   className="p-4 border-b border-gray-100"
                   style={{ padding: "10px 10px" }}
