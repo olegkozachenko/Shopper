@@ -1,4 +1,5 @@
 import '../app/globals.css'
+import ScrollSmootherProvider from "@/components/ScrollSmootherProvider";
 
 export default function RootLayout({
   children,
@@ -7,7 +8,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        <ScrollSmootherProvider>{children}</ScrollSmootherProvider>
+      </body>
     </html>
   );
 }

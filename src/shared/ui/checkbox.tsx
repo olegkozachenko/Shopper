@@ -14,11 +14,11 @@ export default function Checkbox({ checked, onChange }: Props) {
         className="sr-only"
       />
 
-      <span className="flex h-[22px] w-[22px] items-center justify-center border border-black bg-white text-black">
+      <span className="flex h-[20px] w-[20px] items-center justify-center border border-black bg-white text-black">
         {checked ? (
           <svg
-            width="18"
-            height="18"
+            width="16"
+            height="16"
             viewBox="0 0 24 24"
             fill="none"
           >

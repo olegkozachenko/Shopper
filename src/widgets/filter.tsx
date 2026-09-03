@@ -1,21 +1,25 @@
 "use client";
+import { useEffect, useRef, useState } from "react";
+import Checkbox from "@/shared/ui/checkbox";
+import { gsap } from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
 
-import { useState } from "react";
+gsap.registerPlugin(ScrollTrigger);
 
 const filters = [
   {
-    id: "shoes",
-    title: "Обувь",
+    id: "size",
+    title: "Размер",
     items: [
-      { name: "Обувь1" },
-      { name: "Обувь2" },
-      { name: "Обувь3" },
-      { name: "Обувь4" },
-      { name: "Обувь5" },
-      { name: "Обувь6" },
-      { name: "Обувь7" },
-      { name: "Обувь8" },
-      { name: "Обувь9" },
+      { name: "36" },
+      { name: "37" },
+      { name: "38" },
+      { name: "39" },
+      { name: "40" },
+      { name: "41" },
+      { name: "42" },
+      { name: "43" },
+      { name: "44" },
     ],
   },
   {
@@ -33,13 +37,59 @@ const filters = [
       { name: "Бургеры9" },
     ],
   },
+  {
+    id: "color",
+    title: "Цвет",
+    items: [
+      { name: "Красный" },
+      { name: "Синий" },
+      { name: "Зеленый" },
+      { name: "Желтый" },
+      { name: "Черный" },
+      { name: "Белый" },
+      { name: "Фиолетовый" },
+      { name: "Оранжевый" },
+      { name: "Розовый" },
+    ],
+  },
 ];
 
 export function CategoryDropdown() {
+  const dropdownRef = useRef<HTMLDivElement>(null);
   const [openedFilters, setOpenedFilters] = useState<string[]>([]);
+  const [selected, setSelected] = useState<string[]>([]);
 
+  useEffect(() => {
+    const dropdown = dropdownRef.current;
+    const catalog = dropdown?.closest("[data-catalog-layout]");
+
+    if (!dropdown || !catalog) {
+      return;
+    }
+
+    const pin = ScrollTrigger.create({
+      trigger: catalog,
+      start: "top 100px",
+      end: "bottom bottom",
+      pin: dropdown,
+      pinSpacing: false,
+      invalidateOnRefresh: true,
+    });
+
+    return () => {
+      pin.kill();
+    };
+  }, []);
+
+  const toggle = (name: string) => {
+    setSelected((current) =>
+      current.includes(name)
+        ? current.filter((item) => item !== name)
+        : [...current, name],
+    );
+  };
   return (
-    <div className="flex w-[238px] flex-col gap-1">
+    <div ref={dropdownRef} className="flex w-[238px] flex-col gap-1">
       {filters.map((filter) => {
         const isOpen = openedFilters.includes(filter.id);
 
@@ -66,7 +116,9 @@ export function CategoryDropdown() {
               <svg
                 aria-hidden="true"
                 className={`h-4 w-4 shrink-0 transition-all duration-200 ${
-                  isOpen ? "opacity-100" : "rotate-180 opacity-0 group-hover:opacity-100"
+                  isOpen
+                    ? "opacity-100"
+                    : "rotate-180 opacity-0 group-hover:opacity-100"
                 }`}
                 fill="none"
                 viewBox="0 0 24 24"
@@ -90,7 +142,13 @@ export function CategoryDropdown() {
                         className="flex w-full items-baseline gap-[11px] text-left text-[15px] leading-[1.15] text-neutral-950"
                         type="button"
                       >
-                        <span>{category.name}</span>
+                        <span className="flex items-center gap-[7px]">
+                          <Checkbox
+                            checked={selected.includes(category.name)}
+                            onChange={() => toggle(category.name)}
+                          />
+                          {category.name}
+                        </span>
                         <span className="text-[13px] text-neutral-400" />
                       </button>
                     </li>

@@ -33,10 +33,10 @@ export default function Header() {
             </li>
             <li>
               <Link
-                href="/Kids"
+                href="/catalog"
                 className="text-black no-underline flex items-center"
               >
-                Детям
+                Каталог
               </Link>
             </li>
             <li>

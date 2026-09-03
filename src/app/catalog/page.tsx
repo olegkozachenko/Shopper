@@ -9,11 +9,16 @@ export default function Catalog() {
     <div className="">
       <div style={{ padding: "0px 100px" }}>
         <Header />
-        <div className="flex items-center" style={{ padding: "30px 75px" }}>
-          <div className="flex flex-row  gap-[100px] pt-8">
-            <div className="flex flex-col pt-8">
+        <div className="flex" style={{ padding: "30px 75px" }}>
+          <div
+            className="flex h-full flex-row items-start gap-[100px] pt-8"
+            data-catalog-layout
+          >
+            <aside className="w-[238px] shrink-0">
+              
               <CategoryDropdown />
-            </div>
+            </aside>
+
             <div className="flex flex-row gap-[20px] w-full flex-wrap">
               <CatalogCard
                 brand={"adidas Originals"}

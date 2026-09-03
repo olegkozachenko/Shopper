@@ -9,6 +9,24 @@
   margin: 0;
 }
 
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+#smooth-wrapper {
+  overflow: hidden;
+}
+
+#smooth-content {
+  will-change: transform;
+}
+
 .pl-100 {
   padding-left: 100px;
 }
